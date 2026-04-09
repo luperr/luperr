@@ -1,4 +1,4 @@
-# hey, I'm Luperr 👋
+# Hey, I'm Luperr 👋
 
 Systems engineer by day. Overengineer by choice.
 
