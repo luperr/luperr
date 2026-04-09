@@ -1,16 +1,16 @@
-## Hi there 👋
+# hey, I'm Luperr 👋
 
-<!--
-**luperr/luperr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems engineer by day. Overengineer by choice.
 
-Here are some ideas to get you started:
+Cloud, IaC, pipelines, and tooling are my bread and butter —
+Azure, AWS, Terraform, Ansible, Cloudflare. I like
+building things that are a bit too well-architected for their own good.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently building:**
+- 🃏 [ScryMarket.au](https://scrymarket.au) — MTG card price aggregator
+  for the Australian market (Next.js, AWS, TypeScript, too much Terraform)
+- 🏠 A homelab that has no business being this complicated
+
+**Also into:** TTRPGs · Magic: The Gathering · video games
+
+> *"It's not overengineered. It's a learning opportunity."*
